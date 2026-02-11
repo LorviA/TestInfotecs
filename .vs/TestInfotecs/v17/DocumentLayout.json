@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\TestInfotecs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\dtos\\resultfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\dtos\\resultfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\dtos\\valuedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\dtos\\valuedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\models\\values.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\models\\values.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\services\\valueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\services\\valueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\models\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\models\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\testinfotecs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\testinfotecs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\dtos\\uploadresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\dtos\\uploadresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\dtos\\uploadrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\dtos\\uploadrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\repositories\\valuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\repositories\\valuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\services\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\services\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\services\\ivalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\services\\ivalueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\repositories\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\repositories\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\repositories\\ivaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\repositories\\ivaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\repositories\\iresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\repositories\\iresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\testinfotecs.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\testinfotecs.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|c:\\users\\user\\desktop\\testinfotecs\\testinfotecs\\services\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75522475-A015-457F-98A4-FB68960EFD42}|TestInfotecs\\TestInfotecs.csproj|solutionrelative:testinfotecs\\services\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\appsettings.json",
+              "RelativeDocumentMoniker": "TestInfotecs\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\appsettings.json",
+              "RelativeToolTip": "TestInfotecs\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-11T11:15:19.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TestInfotecs.http",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\TestInfotecs.http",
+              "RelativeDocumentMoniker": "TestInfotecs\\TestInfotecs.http",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\TestInfotecs.http",
+              "RelativeToolTip": "TestInfotecs\\TestInfotecs.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-11T11:15:15.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Program.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Program.cs",
+              "RelativeToolTip": "TestInfotecs\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T10:15:08.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResultsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Controllers\\ResultsController.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Controllers\\ResultsController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Controllers\\ResultsController.cs",
+              "RelativeToolTip": "TestInfotecs\\Controllers\\ResultsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T10:14:04.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "TestInfotecs\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T10:11:48.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResultService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\ResultService.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Services\\ResultService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\ResultService.cs",
+              "RelativeToolTip": "TestInfotecs\\Services\\ResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T10:11:18.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IResultService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\IResultService.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Services\\IResultService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\IResultService.cs",
+              "RelativeToolTip": "TestInfotecs\\Services\\IResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T10:11:00.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValueService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\ValueService.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Services\\ValueService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\ValueService.cs*",
+              "RelativeToolTip": "TestInfotecs\\Services\\ValueService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:44:40.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IValueService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\IValueService.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Services\\IValueService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Services\\IValueService.cs",
+              "RelativeToolTip": "TestInfotecs\\Services\\IValueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:44:17.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\ResultRepository.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Repositories\\ResultRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\ResultRepository.cs",
+              "RelativeToolTip": "TestInfotecs\\Repositories\\ResultRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:41:52.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\IResultRepository.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Repositories\\IResultRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\IResultRepository.cs",
+              "RelativeToolTip": "TestInfotecs\\Repositories\\IResultRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:41:29.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ValueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\ValueRepository.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Repositories\\ValueRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\ValueRepository.cs",
+              "RelativeToolTip": "TestInfotecs\\Repositories\\ValueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:39:11.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IValueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\IValueRepository.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Repositories\\IValueRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Repositories\\IValueRepository.cs",
+              "RelativeToolTip": "TestInfotecs\\Repositories\\IValueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:37:14.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ValueDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\ValueDto.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Dtos\\ValueDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\ValueDto.cs*",
+              "RelativeToolTip": "TestInfotecs\\Dtos\\ValueDto.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:31:07.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UploadResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\UploadResponseDto.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Dtos\\UploadResponseDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\UploadResponseDto.cs",
+              "RelativeToolTip": "TestInfotecs\\Dtos\\UploadResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:26:07.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResultFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\ResultFilterDto.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Dtos\\ResultFilterDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\ResultFilterDto.cs",
+              "RelativeToolTip": "TestInfotecs\\Dtos\\ResultFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:20:32.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UploadRequest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\UploadRequest.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Dtos\\UploadRequest.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Dtos\\UploadRequest.cs",
+              "RelativeToolTip": "TestInfotecs\\Dtos\\UploadRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:18:42.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "TestInfotecs\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T08:41:07.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TestInfotecs\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:55:14.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Values.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Models\\Values.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Models\\Values.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Models\\Values.cs*",
+              "RelativeToolTip": "TestInfotecs\\Models\\Values.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:45:03.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Models\\Result.cs",
+              "RelativeDocumentMoniker": "TestInfotecs\\Models\\Result.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\Models\\Result.cs",
+              "RelativeToolTip": "TestInfotecs\\Models\\Result.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAjwBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:34:39.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestInfotecs.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\TestInfotecs.csproj",
+              "RelativeDocumentMoniker": "TestInfotecs\\TestInfotecs.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\TestInfotecs\\TestInfotecs\\TestInfotecs.csproj",
+              "RelativeToolTip": "TestInfotecs\\TestInfotecs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T06:33:59.074Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  # База данных PostgreSQL с расширением TimescaleDB
+  timescaledb:
+    image: timescale/timescaledb:latest-pg15
+    container_name: timescale_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: timescale_db
+      POSTGRES_USER: timescale_user
+      POSTGRES_PASSWORD: timescale_pass123
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - timescale_data:/var/lib/postgresql/data
+      - ./init-timescale.sql:/docker-entrypoint-initdb.d/init-timescale.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U timescale_user -d timescale_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # API приложение
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: timescale_api
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Host=timescaledb;Port=5432;Database=timescale_db;Username=timescale_user;Password=timescale_pass123
+    depends_on:
+      timescaledb:
+        condition: service_healthy
+    volumes:
+      - ./logs:/app/logs
+
+volumes:
+  timescale_data:
